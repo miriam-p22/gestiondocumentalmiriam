@@ -1,0 +1,30 @@
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.card-title {
+  color: #1a2b44;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.btn-reporte {
+  background: #d32f2f;
+  color: white;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-reporte:hover {
+  background: #b71c1c;
+}

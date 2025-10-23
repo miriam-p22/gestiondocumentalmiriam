@@ -1,0 +1,142 @@
+/* === MODALES REUTILIZABLES === */
+
+/* Fondo oscuro que cubre toda la pantalla */
+.modal {
+  display: none; /* Oculto por defecto */
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(2px);
+}
+
+/* Contenedor central del modal */
+.modal-contenido {
+  background-color: #fff;
+  margin: 10% auto;
+  padding: 25px 30px;
+  border-radius: 12px;
+  width: 340px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  animation: aparecer 0.25s ease-out;
+}
+
+/* Título y texto */
+.modal-contenido h4 {
+  color: #1a2b44;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.modal-contenido p {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+/* Botón de cierre (X) */
+.cerrar {
+  color: #fff;
+  background: #e53935;
+  font-weight: bold;
+  border-radius: 50%;
+  padding: 2px 8px;
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.cerrar:hover {
+  background: #b71c1c;
+}
+
+/* Animación de aparición */
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Tamaños alternativos */
+.modal-sm {
+  width: 280px;
+}
+
+.modal-lg {
+  width: 500px;
+}
+
+/* Alineación opcional (izquierda o derecha) */
+.modal-left .modal-contenido {
+  margin: 10% 0 0 10%;
+}
+
+.modal-right .modal-contenido {
+  margin: 10% 10% 0 auto;
+}
+
+.modal-contenido input,
+.modal-contenido textarea {
+  width: 90%;
+  padding: 8px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Botones dentro del modal */
+.modal-contenido .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+/* === Estilos adicionales para visualización de documentos === */
+.documento-vista {
+  background: #fafafa;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 8px;
+  max-height: 400px;
+  overflow-y: auto;
+  text-align: left;
+}
+
+.titulo-modal {
+  color: #3b5ba8;
+  font-weight: 700;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.titulo-doc {
+  font-size: 32px;
+  color: #999;
+  margin-bottom: 15px;
+}
+
+.texto-doc {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
